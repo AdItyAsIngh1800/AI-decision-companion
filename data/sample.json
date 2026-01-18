@@ -1,0 +1,39 @@
+{
+  "decision_type": "job_offer",
+  "options": [
+    {
+      "name": "Offer A",
+      "numeric_features": {
+        "salary": 45,
+        "growth": 8,
+        "work_life": 6
+      },
+      "categorical_features": {
+        "location": "remote"
+      },
+      "text_features": {
+        "notes": "High growth role, demanding workload."
+      }
+    },
+    {
+      "name": "Offer B",
+      "numeric_features": {
+        "salary": 30,
+        "growth": 6,
+        "work_life": 8
+      },
+      "categorical_features": {
+        "location": "onsite"
+      },
+      "text_features": {
+        "notes": "Good balance, stable team."
+      }
+    }
+  ],
+  "weights": {
+    "salary": 40,
+    "growth": 30,
+    "work_life": 20,
+    "location": 10
+  }
+}
